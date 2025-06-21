@@ -35,6 +35,8 @@ The Roblox Ranking API uses a single dynamic endpoint for all role-related actio
 ```http
 GET /api/role-management/ABC123TOKEN/123456/987654/promote
 
+GET /api/role-management/ABC123TOKEN/123456/987654/promote
+
 # 🏘️ Group Management (Group-wide)
 
 GET /api/group-management/:token/:groupId/:action/[:additionalInfo]
@@ -67,7 +69,7 @@ GET /api/group-management/:token/:groupId/:action/[:additionalInfo]
 
 GET /api/group-management/ABC123/123456/shout/Hello%20everyone!
 GET /api/group-management/ABC123/123456/deleteWallPost/9999
-GET /api/group-management/ABC123/123456/deleteWallPostByUser/9999
+GET /api/group-management/ABC123/123456/deleteWallPostByUser
 
 
 ---
@@ -81,9 +83,15 @@ GET /api/group-management/ABC123/123456/deleteWallPostByUser/9999
   "message": "Action completed successfully."
 }
 
-### Failure
+Failure
+
 {
   "success": false,
   "message": "Invalid parameters or failed action.",
+  "error": {
+    "name": "ErrorType",
+    "message": "Detailed message"
+  }
 }
+
 
