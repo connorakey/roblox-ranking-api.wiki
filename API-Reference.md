@@ -4,6 +4,7 @@ The Roblox Ranking API uses a single dynamic endpoint for all role-related actio
 
 
 ---
+# Role Management API
 
 ## 🔑 URL Parameters
 
