@@ -30,7 +30,7 @@ Key highlights:
 ## Getting Started
 
 To get up and running quickly, see the following wiki sections:  
-- [Setting up your `.env` file](./Setting-up-your-env-file)  
+- [Setting up your `.env` file](./Creating-your-own-.env-file)  
 - [Docker Deployment Guide](./Docker-Deployment)  
 - [Running Locally](./Running-Locally)  
 
