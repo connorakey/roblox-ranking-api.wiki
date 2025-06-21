@@ -34,3 +34,56 @@ The Roblox Ranking API uses a single dynamic endpoint for all role-related actio
 ### Promote a user
 ```http
 GET /api/role-management/ABC123TOKEN/123456/987654/promote
+
+# 🏘️ Group Management (Group-wide)
+
+GET /api/group-management/:token/:groupId/:action/[:additionalInfo]
+
+
+---
+
+## Parameters
+
+| Param            | Description                                           |
+|------------------|-------------------------------------------------------|
+| `:token`         | Your API key or user token                            |
+| `:groupId`       | The target Roblox group ID                            |
+| `:action`        | One of `shout`, `deleteWallPost`, `deleteWallPostByUser` |
+| `:additionalInfo`| Required for `shout` (message) and `deleteWallPost` (postId) |
+
+---
+
+## Actions
+
+| Action                 | Description                             | `:additionalInfo` Required? |
+|------------------------|-----------------------------------------|------------------------------|
+| `shout`                | Post a shout to the group               | ✅ `message` (URL-encoded)   |
+| `deleteWallPost`       | Delete a wall post by post ID           | ✅ `postId`                  |
+| `deleteWallPostByUser` | Delete most recent post by a user       | ❌ (handled automatically)   |
+
+---
+
+## Example Usage
+
+GET /api/group-management/ABC123/123456/shout/Hello%20everyone!
+GET /api/group-management/ABC123/123456/deleteWallPost/9999
+GET /api/group-management/ABC123/123456/deleteWallPostByUser/9999
+
+
+---
+
+## ✅ Response Format
+
+### Success
+```json
+{
+  "success": true,
+  "message": "Action completed successfully."
+}
+
+### Failure
+{
+  "success": false,
+  "message": "Invalid parameters or failed action.",
+}
+
