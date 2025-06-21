@@ -7,7 +7,7 @@ This page will guide you through deploying the **Roblox Ranking API** using Dock
 ## Prerequisites
 
 - A Linux machine with [Docker installed](https://docs.docker.com/get-docker/)
-- A properly configured `.env` file with your environment variables (see the [Setting up your `.env` file](./Setting-up-your-env-file) wiki page)
+- A properly configured `.env` file with your environment variables (see the [Setting up your `.env` file](./Creating-your-own-.env-file) wiki page)
 - Basic familiarity with terminal/command line usage
 
 ---
