@@ -8,7 +8,7 @@ This guide will help you run the **Roblox Ranking API** on your local machine wi
 
 - Node.js installed (version 16 or newer recommended)  
 - npm (Node.js package manager) installed  
-- A properly configured `.env` file with your environment variables (see the [Setting up your `.env` file](./Setting-up-your-env-file) wiki page)  
+- A properly configured `.env` file with your environment variables (see the [Setting up your `.env` file](./Creating-your-own-.env-file) wiki page)  
 
 ---
 
