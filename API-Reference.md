@@ -1,7 +1,7 @@
 
 # 📚 API Reference
 
-The Roblox Ranking API uses a single dynamic endpoint for all role-related actions.
+The Roblox Ranking API splits the different actions into multiple sub APIs to improve readability of the code, and allow for future expansion
 
 ---
 
